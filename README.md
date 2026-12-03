@@ -14,3 +14,8 @@ Technologies Used
 
 Created By
 Zaxra-A
+
+How to View the Website
+1. Open the project folder.
+2. Open index.html in a web browser.
+3. Use the navigation menu to visit other pages.
