@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Trip - Explore Swat</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>Explore Swat</h1>
+        <p>Discover the Natural Beauty of Pakistan</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="visit.html">Visitor Information</a>
+            <a href="plan.html">Plan Your Trip</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h2>Plan Your Trip to Swat</h2>
+
+        <p>
+            Complete the form below to prepare your travel plan.
+            Share your preferences and enjoy planning your journey.
+        </p>
+
+        <form action="" method="get">
+
+            <!-- FIELDSET 1 -->
+
+            <fieldset>
+
+                <legend>Traveller Details</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                    autofocus
+                >
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@gmail.com"
+                    required
+                >
+
+                <label for="mobile">Mobile Number:</label>
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="03XXXXXXXXX"
+                    pattern="03[0-9]{9}"
+                    title="Enter 11 digits starting with 03"
+                    required
+                >
+
+                <label for="departure">Departure City:</label>
+
+                <input
+                    type="text"
+                    id="departure"
+                    name="departure"
+                    list="cities"
+                    placeholder="Select or enter your city"
+                    required
+                >
+
+                <datalist id="cities">
+                    <option value="Lahore">
+                    <option value="Islamabad">
+                    <option value="Karachi">
+                    <option value="Peshawar">
+                    <option value="Kharian">
+                    <option value="Mardan">
+                </datalist>
+
+                <label for="travellers">Number of Travellers:</label>
+
+                <input
+                    type="number"
+                    id="travellers"
+                    name="travellers"
+                    min="1"
+                    max="12"
+                    value="1"
+                    required
+                >
+
+                <label for="arrival">Arrival Date:</label>
+
+                <input
+                    type="date"
+                    id="arrival"
+                    name="arrival"
+                    min="2026-12-03"
+                    required
+                >
+
+                <label for="time">Arrival Time:</label>
+
+                <input
+                    type="time"
+                    id="time"
+                    name="time"
+                    required
+                >
+
+            </fieldset>
+
+
+            <!-- FIELDSET 2 -->
+
+            <fieldset>
+
+                <legend>Trip Preferences</legend>
+
+                <p>Choose Your Trip Type:</p>
+
+                <input
+                    type="radio"
+                    id="solo"
+                    name="triptype"
+                    value="Solo"
+                    checked
+                >
+                <label for="solo">Solo</label>
+
+                <input
+                    type="radio"
+                    id="family"
+                    name="triptype"
+                    value="Family"
+                >
+                <label for="family">Family</label>
+
+                <input
+                    type="radio"
+                    id="friends"
+                    name="triptype"
+                    value="Friends"
+                >
+                <label for="friends">Friends</label>
+
+
+                <label for="transport">Choose Transport:</label>
+
+                <select id="transport" name="transport" required>
+
+                    <optgroup label="By Road">
+                        <option value="car" selected>Private Car</option>
+                        <option value="bus">Public Bus</option>
+                        <option value="van">Tourist Van</option>
+                        <option value="jeep">Jeep</option>
+                    </optgroup>
+
+                    <optgroup label="By Air or Rail">
+                        <option value="flight">Airplane</option>
+                        <option value="train">Train</option>
+                        <option value="connecting">Connecting Transport</option>
+                        <option value="other">Other</option>
+                    </optgroup>
+
+                </select>
+
+
+                <p>Select Your Favourite Activities:</p>
+
+                <input
+                    type="checkbox"
+                    id="photography"
+                    name="activities"
+                    value="Photography"
+                >
+                <label for="photography">Photography</label>
+
+                <input
+                    type="checkbox"
+                    id="hiking"
+                    name="activities"
+                    value="Hiking"
+                >
+                <label for="hiking">Hiking</label>
+
+                <input
+                    type="checkbox"
+                    id="food"
+                    name="activities"
+                    value="Food Tour"
+                >
+                <label for="food">Food Tour</label>
+
+                <input
+                    type="checkbox"
+                    id="history"
+                    name="activities"
+                    value="History Walk"
+                >
+                <label for="history">History Walk</label>
+
+
+                <label for="budget">Budget Per Person (PKR):</label>
+
+                <input
+                    type="range"
+                    id="budget"
+                    name="budget"
+                    min="5000"
+                    max="100000"
+                    step="5000"
+                    value="30000"
+                >
+
+
+                <label for="requests">Special Requests:</label>
+
+                <textarea
+                    id="requests"
+                    name="requests"
+                    rows="5"
+                    cols="35"
+                    maxlength="250"
+                    placeholder="Write your special requests here..."
+                ></textarea>
+
+
+                <input
+                    type="checkbox"
+                    id="agreement"
+                    name="agreement"
+                    value="Agreed"
+                    required
+                >
+
+                <label for="agreement">
+                    I agree to be contacted.
+                </label>
+
+            </fieldset>
+
+
+            <button type="submit">Send Plan</button>
+
+            <button type="reset">Clear</button>
+
+        </form>
+
+        <p>
+            <a href="#top">Back to Top ↑</a>
+        </p>
+
+    </main>
+
+
+    <footer>
+
+        <h2>Contact Us</h2>
+
+        <address>
+            Explore Pakistan Travel Guide<br>
+            Email:
+            <a href="mailto:info@explorepakistan.example">
+                info@explorepakistan.example
+            </a>
+        </address>
+
+        <p>
+            Image credits: Unsplash and Pixabay.
+            Images used for educational purposes.
+        </p>
+
+        <p>
+            &copy; 2026 Explore Swat. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
